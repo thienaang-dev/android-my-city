@@ -1,3 +1,218 @@
 <resources>
   <string name="app_name">My City</string>
+
+  <string name="hcm">Ho Chi Minh city</string>
+  <string name="dn">Da Nang</string>
+  <string name="hn">Hanoi</string>
+
+  <string name="hcm_war_remnants_museum_name">War Remnants Museum</string>
+  <string name="hcm_war_remnants_museum_category">History</string>
+  <string name="hcm_war_remnants_museum_description">A sobering museum documenting the Vietnam War through photographs, artifacts, and military equipment.</string>
+  <string name="hcm_war_remnants_museum_content">The War Remnants Museum provides a deeply moving account of Vietnam’s wartime history. Through photographs, preserved artifacts, and military vehicles, visitors gain insight into the struggles faced by the Vietnamese people.
+
+The museum is not only a historical archive but also a reminder of the resilience of the nation. It encourages reflection on the importance of peace and the human cost of conflict, leaving a lasting impression on all who visit.</string>
+
+  <string name="hcm_notre_dame_cathedral_name">Notre Dame Cathedral Basilica</string>
+  <string name="hcm_notre_dame_cathedral_category">Landmark</string>
+  <string name="hcm_notre_dame_cathedral_description">A French-colonial era cathedral built in the late 19th century, famous for its neo-Romanesque architecture.</string>
+  <string name="hcm_notre_dame_cathedral_content">Built by French colonists in the late 1800s, Notre Dame Cathedral Basilica stands as a symbol of Saigon’s colonial past. Its red brick façade and twin bell towers dominate the city’s skyline.
+
+Inside, the cathedral offers a peaceful retreat from the bustling streets outside. It remains an active place of worship and a cultural landmark, blending European architecture with Vietnamese heritage.</string>
+
+  <string name="hcm_ben_thanh_market_name">Ben Thanh Market</string>
+  <string name="hcm_ben_thanh_market_category">Shopping</string>
+  <string name="hcm_ben_thanh_market_description">Bustling central market offering souvenirs, handicrafts, clothing, and delicious street food.</string>
+  <string name="hcm_ben_thanh_market_content">Ben Thanh Market is one of Ho Chi Minh City’s most vibrant hubs. From early morning until late evening, vendors sell everything from fresh produce to handicrafts and souvenirs.
+
+The market is also a paradise for food lovers, with stalls serving traditional Vietnamese dishes. It’s a lively place to experience the city’s energy and practice bargaining skills.</string>
+
+  <string name="hcm_bitexco_tower_name">Bitexco Financial Tower</string>
+  <string name="hcm_bitexco_tower_category">Modern Attraction</string>
+  <string name="hcm_bitexco_tower_description">Iconic skyscraper with a lotus-bud design, featuring the Saigon Skydeck for panoramic city views.</string>
+  <string name="hcm_bitexco_tower_content">The Bitexco Financial Tower is a striking symbol of modern Ho Chi Minh City. Its lotus-inspired design reflects Vietnam’s cultural identity while showcasing its economic growth.
+
+Visitors can ascend to the Saigon Skydeck for sweeping views of the city. At night, the tower glows against the skyline, representing the city’s dynamic spirit.</string>
+
+  <string name="hcm_cu_chi_tunnels_name">Cu Chi Tunnels</string>
+  <string name="hcm_cu_chi_tunnels_category">History</string>
+  <string name="hcm_cu_chi_tunnels_description">An extensive underground network used during the Vietnam War, offering guided tours and historical insight.</string>
+  <string name="hcm_cu_chi_tunnels_content">The Cu Chi Tunnels are a fascinating glimpse into wartime ingenuity. Stretching for hundreds of kilometers, they were used by soldiers for shelter, supply routes, and surprise attacks.
+
+Today, visitors can crawl through sections of the tunnels and learn about the hardships endured. It’s a powerful reminder of resilience and resourcefulness during conflict.</string>
+
+  <string name="hcm_saigon_opera_house_name">Saigon Opera House</string>
+  <string name="hcm_saigon_opera_house_category">Culture</string>
+  <string name="hcm_saigon_opera_house_description">Elegant French colonial building hosting concerts, ballets, and traditional Vietnamese performances.</string>
+  <string name="hcm_saigon_opera_house_content">The Saigon Opera House is a masterpiece of French colonial architecture. Its ornate façade and grand interior make it one of the city’s most beautiful landmarks.
+
+Beyond its design, the Opera House hosts a variety of performances, from classical concerts to traditional Vietnamese shows. It’s a cultural gem that connects past and present.</string>
+
+  <string name="hcm_jade_emperor_pagoda_name">Jade Emperor Pagoda</string>
+  <string name="hcm_jade_emperor_pagoda_category">Religion</string>
+  <string name="hcm_jade_emperor_pagoda_description">Atmospheric Taoist temple filled with intricate carvings, statues, and incense-filled halls.</string>
+  <string name="hcm_jade_emperor_pagoda_content">The Jade Emperor Pagoda is one of Ho Chi Minh City’s most atmospheric temples. Built in the early 20th century, it is dedicated to the Jade Emperor, the supreme Taoist god.
+
+Inside, visitors encounter intricate statues, carvings, and incense-filled halls. It’s a spiritual retreat that offers a glimpse into Vietnam’s religious traditions.</string>
+
+  <string name="hcm_bui_vien_street_name">Bui Vien Walking Street</string>
+  <string name="hcm_bui_vien_street_category">Nightlife</string>
+  <string name="hcm_bui_vien_street_description">Vibrant backpacker hub with bars, clubs, street food, and live music, especially lively at night.</string>
+  <string name="hcm_bui_vien_street_content">Bui Vien Street is the heart of Ho Chi Minh City’s nightlife. Known as the backpacker district, it comes alive after dark with neon lights, music, and bustling crowds.
+
+Bars, clubs, and street food vendors line the street, offering endless entertainment. It’s a lively place to meet people and experience the city’s youthful energy.</string>
+
+  <string name="hcm_cholon_chinatown_name">Cholon (Chinatown)</string>
+  <string name="hcm_cholon_chinatown_category">Culture</string>
+  <string name="hcm_cholon_chinatown_description">Historic Chinese district featuring temples, traditional medicine shops, and bustling markets like Binh Tay.</string>
+  <string name="hcm_cholon_chinatown_content">Cholon, Ho Chi Minh City’s Chinatown, is a district rich in history and culture. Its temples, markets, and traditional medicine shops reflect centuries of Chinese influence.
+
+Visitors can explore Binh Tay Market and admire ornate temples. Cholon offers a unique blend of Vietnamese and Chinese heritage, making it a fascinating area to discover.</string>
+
+  <string name="hcm_saigon_river_cruise_name">Saigon River Cruise</string>
+  <string name="hcm_saigon_river_cruise_category">Leisure</string>
+  <string name="hcm_saigon_river_cruise_description">Relaxing boat ride offering views of the city skyline, often with dining and cultural performances onboard.</string>
+  <string name="hcm_saigon_river_cruise_content">A Saigon River Cruise is a relaxing way to see the city from a different perspective. Boats glide along the river, offering views of the skyline and bridges.
+
+Many cruises include dining and cultural performances, making it a memorable evening activity. It’s a perfect blend of leisure and culture.</string>
+
+
+  <string name="dn_ba_na_hills_name">Ba Na Hills</string>
+  <string name="dn_ba_na_hills_category">Attraction</string>
+  <string name="dn_ba_na_hills_description">A mountain resort famous for the Golden Bridge, cable car rides, and French village architecture.</string>
+  <string name="dn_ba_na_hills_content">Ba Na Hills is one of Đà Nẵng’s most popular attractions, perched high in the mountains. Visitors ascend via one of the world’s longest cable cars, enjoying breathtaking views of lush valleys and forests.
+
+The highlight is the Golden Bridge, held aloft by giant stone hands, which has become an iconic symbol of modern Vietnam. With its French village, gardens, and amusement park, Ba Na Hills offers a mix of culture, leisure, and fun.</string>
+
+  <string name="dn_dragon_bridge_name">Dragon Bridge</string>
+  <string name="dn_dragon_bridge_category">Landmark</string>
+  <string name="dn_dragon_bridge_description">Iconic bridge shaped like a dragon that breathes fire and water during weekend nights.</string>
+  <string name="dn_dragon_bridge_content">The Dragon Bridge is a striking modern landmark that spans the Han River. Its dragon-shaped design symbolizes prosperity and power, reflecting Vietnamese cultural motifs.
+
+On weekend nights, the dragon comes alive, breathing fire and water in a dazzling display. It’s a favorite gathering spot for locals and tourists, showcasing Đà Nẵng’s vibrant spirit.</string>
+
+  <string name="dn_my_khe_beach_name">My Khe Beach</string>
+  <string name="dn_my_khe_beach_category">Beach</string>
+  <string name="dn_my_khe_beach_description">A long sandy beach known for its clear waters, surfing, and relaxation spots.</string>
+  <string name="dn_my_khe_beach_content">My Khe Beach is often hailed as one of Vietnam’s most beautiful beaches. Its soft white sand and gentle waves make it perfect for swimming, sunbathing, and water sports.
+
+The beach is lined with resorts, cafes, and seafood restaurants, offering a relaxing escape. Whether you’re seeking adventure or tranquility, My Khe delivers.</string>
+
+  <string name="dn_marble_mountains_name">Marble Mountains</string>
+  <string name="dn_marble_mountains_category">Nature</string>
+  <string name="dn_marble_mountains_description">Cluster of limestone and marble hills with caves, temples, and panoramic views.</string>
+  <string name="dn_marble_mountains_content">The Marble Mountains are a cluster of five limestone hills, each named after an element. They are dotted with caves, pagodas, and shrines, making them both a spiritual and natural wonder.
+
+Climbing to the top rewards visitors with panoramic views of Đà Nẵng and the coastline. It’s a place where history, religion, and nature intertwine beautifully.</string>
+
+  <string name="dn_son_tra_peninsula_name">Son Tra Peninsula</string>
+  <string name="dn_son_tra_peninsula_category">Nature</string>
+  <string name="dn_son_tra_peninsula_description">A lush peninsula home to the Linh Ung Pagoda and rare red-shanked douc langurs.</string>
+  <string name="dn_son_tra_peninsula_content">Son Tra Peninsula is a green oasis just outside the city. Its forests are home to rare wildlife, including the endangered red-shanked douc langur.
+
+The peninsula also hosts the Linh Ung Pagoda, with its towering Lady Buddha statue overlooking the sea. It’s a serene escape blending nature and spirituality.</string>
+
+  <string name="dn_cham_museum_name">Cham Museum</string>
+  <string name="dn_cham_museum_category">History</string>
+  <string name="dn_cham_museum_description">Museum showcasing Cham artifacts, sculptures, and cultural heritage.</string>
+  <string name="dn_cham_museum_content">The Cham Museum houses the world’s largest collection of Cham artifacts. Its sculptures and carvings reflect the artistry of the ancient Cham civilization.
+
+Visitors gain insight into Vietnam’s diverse cultural heritage, exploring centuries-old relics that highlight the Cham people’s influence in the region.</string>
+
+  <string name="dn_han_market_name">Han Market</string>
+  <string name="dn_han_market_category">Shopping</string>
+  <string name="dn_han_market_description">Bustling local market offering fresh produce, souvenirs, and traditional goods.</string>
+  <string name="dn_han_market_content">Han Market is a lively shopping destination in the heart of Đà Nẵng. Vendors sell everything from fresh seafood to handicrafts and clothing.
+
+It’s a great place to experience local life, practice bargaining, and sample traditional snacks. The market buzzes with energy from morning until night.</string>
+
+  <string name="dn_linh_ung_pagoda_name">Linh Ung Pagoda</string>
+  <string name="dn_linh_ung_pagoda_category">Religion</string>
+  <string name="dn_linh_ung_pagoda_description">A grand Buddhist temple featuring a giant Lady Buddha statue overlooking the sea.</string>
+  <string name="dn_linh_ung_pagoda_content">Linh Ung Pagoda is one of Đà Nẵng’s most important spiritual sites. Its centerpiece is the 67-meter Lady Buddha statue, said to protect fishermen and the city.
+
+The temple complex offers stunning views of the sea and mountains. It’s a peaceful place for reflection and a symbol of faith and protection.</string>
+
+  <string name="dn_hoi_an_day_trip_name">Hoi An Day Trip</string>
+  <string name="dn_hoi_an_day_trip_category">Culture</string>
+  <string name="dn_hoi_an_day_trip_description">Excursion to the UNESCO-listed ancient town of Hoi An, known for lanterns and heritage houses.</string>
+  <string name="dn_hoi_an_day_trip_content">Hoi An is a short trip from Đà Nẵng but feels like stepping back in time. Its lantern-lit streets, heritage houses, and riverside charm make it unforgettable.
+
+Visitors can explore tailor shops, temples, and markets. At night, the town glows with colorful lanterns, creating a magical atmosphere.</string>
+
+  <string name="dn_sun_wheel_name">Sun Wheel</string>
+  <string name="dn_sun_wheel_category">Entertainment</string>
+  <string name="dn_sun_wheel_description">One of the world’s tallest Ferris wheels, offering panoramic views of Da Nang city.</string>
+  <string name="dn_sun_wheel_content">The Sun Wheel is a highlight of Asia Park, towering over Đà Nẵng’s skyline. Its slow rotation offers sweeping views of the city and coastline.
+
+At night, the wheel lights up in vibrant colors, adding to the city’s lively atmosphere. It’s a fun and family-friendly attraction.</string>
+
+  <string name="hn_hoan_kiem_lake_name">Hoan Kiem Lake</string>
+  <string name="hn_hoan_kiem_lake_category">Landmark</string>
+  <string name="hn_hoan_kiem_lake_description">Central lake with Ngoc Son Temple and the iconic Turtle Tower, a symbol of Hanoi.</string>
+  <string name="hn_hoan_kiem_lake_content">Hoan Kiem Lake is the heart of Hanoi, surrounded by legends and history. The Ngoc Son Temple sits on a small island, accessible by a red bridge.
+
+Locals gather here for morning exercise, while tourists enjoy the tranquil scenery. The lake is a symbol of Hanoi’s charm and resilience.</string>
+
+  <string name="hn_old_quarter_name">Old Quarter</string>
+  <string name="hn_old_quarter_category">Culture</string>
+  <string name="hn_old_quarter_description">Historic district with narrow streets, traditional shops, and vibrant street food.</string>
+  <string name="hn_old_quarter_content">The Old Quarter is a maze of narrow streets, each named after the goods once sold there. It’s a living museum of Hanoi’s history and commerce.
+
+Street food stalls, cafes, and shops make it a lively destination. Exploring the Old Quarter is essential for experiencing Hanoi’s soul.</string>
+
+  <string name="hn_temple_of_literature_name">Temple of Literature</string>
+  <string name="hn_temple_of_literature_category">History</string>
+  <string name="hn_temple_of_literature_description">Vietnam’s first university, dedicated to Confucius, with beautiful courtyards and stone steles.</string>
+  <string name="hn_temple_of_literature_content">The Temple of Literature is a serene complex dedicated to Confucius and scholars. Founded in 1070, it served as Vietnam’s first university.
+
+Its courtyards, pavilions, and stone steles honor generations of students. It remains a symbol of learning and respect for knowledge.</string>
+
+  <string name="hn_ho_chi_mausoleum_name">Ho Chi Minh Mausoleum</string>
+  <string name="hn_ho_chi_mausoleum_category">History</string>
+  <string name="hn_ho_chi_mausoleum_description">Monument housing the preserved body of Ho Chi Minh, a key site of national reverence.</string>
+  <string name="hn_ho_chi_mausoleum_content">The Ho Chi Minh Mausoleum is a solemn site where the nation pays respect to its leader. His preserved body lies in a glass case, visited by thousands each year.
+
+The surrounding Ba Dinh Square and museums add to the historical significance. It’s a place of reverence and reflection.</string>
+
+  <string name="hn_thang_long_citadel_name">Thang Long Imperial Citadel</string>
+  <string name="hn_thang_long_citadel_category">History</string>
+  <string name="hn_thang_long_citadel_description">UNESCO World Heritage site showcasing centuries of Vietnamese dynastic history.</string>
+  <string name="hn_thang_long_citadel_content">The Thang Long Imperial Citadel is a UNESCO World Heritage site that reflects over a thousand years of Vietnamese history. Once the political center of ancient dynasties, it has witnessed the rise and fall of empires.
+
+Visitors can explore archaeological remains, ancient gates, and exhibition halls. The citadel is a living testament to Vietnam’s resilience and cultural continuity.</string>
+
+  <string name="hn_vietnam_museum_ethnology_name">Vietnam Museum of Ethnology</string>
+  <string name="hn_vietnam_museum_ethnology_category">Culture</string>
+  <string name="hn_vietnam_museum_ethnology_description">Museum highlighting Vietnam’s diverse ethnic groups with artifacts and traditional houses.</string>
+  <string name="hn_vietnam_museum_ethnology_content">The Vietnam Museum of Ethnology celebrates the country’s cultural diversity. It showcases artifacts, costumes, and tools from Vietnam’s 54 ethnic groups.
+
+Outdoor exhibits include traditional houses, allowing visitors to step into the daily lives of different communities. It’s both educational and immersive.</string>
+
+  <string name="hn_west_lake_name">West Lake</string>
+  <string name="hn_west_lake_category">Nature</string>
+  <string name="hn_west_lake_description">Hanoi’s largest lake, surrounded by pagodas, cafes, and scenic walking paths.</string>
+  <string name="hn_west_lake_content">West Lake is Hanoi’s largest body of water, offering a peaceful retreat from the bustling city. Its shores are dotted with pagodas, gardens, and cafes.
+
+Visitors can stroll along the lake, enjoy local food, or take boat rides. It’s a favorite spot for relaxation and reflection.</string>
+
+  <string name="hn_hanoi_opera_house_name">Hanoi Opera House</string>
+  <string name="hn_hanoi_opera_house_category">Culture</string>
+  <string name="hn_hanoi_opera_house_description">French colonial building hosting concerts, operas, and cultural performances.</string>
+  <string name="hn_hanoi_opera_house_content">The Hanoi Opera House is a stunning example of French colonial architecture. Its elegant design and grand interiors make it a cultural landmark.
+
+It hosts a variety of performances, from classical music to traditional Vietnamese shows. Attending an event here is both a cultural and architectural experience.</string>
+
+  <string name="hn_dong_xuan_market_name">Dong Xuan Market</string>
+  <string name="hn_dong_xuan_market_category">Shopping</string>
+  <string name="hn_dong_xuan_market_description">Large indoor market offering clothing, souvenirs, and local specialties.</string>
+  <string name="hn_dong_xuan_market_content">Dong Xuan Market is Hanoi’s largest indoor market, bustling with vendors and shoppers. It offers everything from clothing and electronics to local specialties.
+
+The market is a lively place to experience daily life and pick up souvenirs. Its atmosphere reflects the energy of Hanoi itself.</string>
+
+  <string name="hn_water_puppet_theatre_name">Water Puppet Theatre</string>
+  <string name="hn_water_puppet_theatre_category">Entertainment</string>
+  <string name="hn_water_puppet_theatre_description">Traditional Vietnamese art form performed on water, with puppets and live music.</string>
+  <string name="hn_water_puppet_theatre_content">The Water Puppet Theatre showcases a unique Vietnamese art form dating back centuries. Puppets glide across water, animated by hidden performers.
+
+Accompanied by live music and storytelling, the shows depict folklore and daily life. It’s a magical experience that blends tradition and creativity.</string>
 </resources>
